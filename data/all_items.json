@@ -151950,5 +151950,71 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/font/font-l/font-lxgw-heartserif.rb",
     "commit_sha": "f922a3a1ecd454ca39e7af8a397f190e308e8354"
+  },
+  {
+    "type": "formula",
+    "name": "verdict",
+    "version": "1.4.5",
+    "desc": "Compute quality functions of 2 and 3-dimensional regions",
+    "homepage": "https://github.com/sandialabs/verdict",
+    "date": "2026-11-27T20:19:01Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/v/verdict.rb",
+    "commit_sha": "d03c49cace5705251d6a46d4afacc5947a20178e"
+  },
+  {
+    "type": "formula",
+    "name": "agrum",
+    "version": "3.4.0",
+    "desc": "C++ Library for Probabilistic Graphical Models",
+    "homepage": "https://pyagrum.gitlab.io/agrum/",
+    "date": "2026-11-28T07:12:53Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/agrum.rb",
+    "commit_sha": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4"
+  },
+  {
+    "type": "formula",
+    "name": "wrangler",
+    "version": "4.169.0",
+    "desc": "CLI tool for Cloudflare Workers",
+    "homepage": "https://developers.cloudflare.com/workers/",
+    "date": "2026-11-28T07:12:53Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/w/wrangler.rb",
+    "commit_sha": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4"
+  },
+  {
+    "type": "formula",
+    "name": "macpow",
+    "version": "0.1.20",
+    "desc": "Real-time power consumption monitor for Apple Silicon Macs",
+    "homepage": "https://github.com/k06a/macpow",
+    "date": "2026-11-28T11:46:52Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/macpow.rb",
+    "commit_sha": "0bec2b578f7af061091223e936b7ceb722b7850b"
+  },
+  {
+    "type": "formula",
+    "name": "ku",
+    "version": "0.14.0",
+    "desc": "Keyboard-driven Kubernetes terminal interface",
+    "homepage": "https://github.com/bjarneo/ku",
+    "date": "2026-11-28T19:34:28Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/k/ku.rb",
+    "commit_sha": "cd42b460b89f81f20504b780d347261aa74c4017"
+  },
+  {
+    "type": "cask",
+    "name": "bloopemail",
+    "version": "1.7.60",
+    "desc": "Email client",
+    "homepage": "https://bloop.email/",
+    "date": "2026-11-28T04:44:16Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/bloopemail.rb",
+    "commit_sha": "10969280de0ddb86d846efcbe25ade0484d00d59"
   }
 ]
