@@ -152016,5 +152016,60 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/b/bloopemail.rb",
     "commit_sha": "10969280de0ddb86d846efcbe25ade0484d00d59"
+  },
+  {
+    "type": "cask",
+    "name": "nextcloud-office",
+    "version": "9.3.8,0",
+    "desc": "Desktop editors for documents, spreadsheets and presentations",
+    "homepage": "https://nextcloud.com/office/",
+    "date": "2026-11-28T12:14:08Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/nextcloud-office.rb",
+    "commit_sha": "da1c8ed660e6a6b39d7f7bb45dd5c0c955dc6b47"
+  },
+  {
+    "type": "cask",
+    "name": "t3-code-cli",
+    "version": "0.1.13",
+    "desc": "Server and command-line interface for T3 Code",
+    "homepage": "https://t3.codes/",
+    "date": "2026-11-28T13:50:23Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/t3-code-cli.rb",
+    "commit_sha": "1c5cecb007efc4f19f27f116ac69791648254267"
+  },
+  {
+    "type": "cask",
+    "name": "font-cal-sans-text-ui",
+    "version": "latest",
+    "desc": "",
+    "homepage": "https://github.com/calcom/sans",
+    "date": "2026-11-29T00:14:41Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/font/font-c/font-cal-sans-text-ui.rb",
+    "commit_sha": "23a2d5a87951e847ae05cb0e2b20a6b879777eb5"
+  },
+  {
+    "type": "cask",
+    "name": "superset",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-11-29T10:54:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/superset.rb",
+    "commit_sha": "1af05aeb6e88e89e154c61009d6e89256b296022"
+  },
+  {
+    "type": "cask",
+    "name": "floodtide",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-11-29T15:20:55Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/floodtide.rb",
+    "commit_sha": "661e2ef48aff1831cd057ef6eab677a1e9ff3d5d"
   }
 ]
