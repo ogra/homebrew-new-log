@@ -152071,5 +152071,137 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/f/floodtide.rb",
     "commit_sha": "661e2ef48aff1831cd057ef6eab677a1e9ff3d5d"
+  },
+  {
+    "type": "formula",
+    "name": "kanzo",
+    "version": "0.4.3",
+    "desc": "Self-hosted kanban board and MCP server for coding agents",
+    "homepage": "https://github.com/emanuele-em/kanzo",
+    "date": "2026-11-30T00:00:44Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/k/kanzo.rb",
+    "commit_sha": "a9931f29a27b29ea25d88f9ce6b118c055cad7b3"
+  },
+  {
+    "type": "formula",
+    "name": "levelrail",
+    "version": "1.5.17",
+    "desc": "Command-line client for the Levelrail self-hosted deployment platform",
+    "homepage": "https://levelrail.com",
+    "date": "2026-11-30T04:44:43Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/l/levelrail.rb",
+    "commit_sha": "8ad8abd99535c96b65465f95f204908f37751b3b"
+  },
+  {
+    "type": "formula",
+    "name": "rustfs-cli",
+    "version": "0.1.39",
+    "desc": "S3-compatible command-line client written in Rust",
+    "homepage": "https://github.com/rustfs/cli",
+    "date": "2026-11-30T06:07:19Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/r/rustfs-cli.rb",
+    "commit_sha": "7f85fdacb7086d3b0e6b9521eecdb878c89dfb05"
+  },
+  {
+    "type": "cask",
+    "name": "greycard",
+    "version": "0.13.1",
+    "desc": "Raw photo editor",
+    "homepage": "https://greycard.org/",
+    "date": "2026-11-29T23:13:09Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/g/greycard.rb",
+    "commit_sha": "fee113c50346b12af5a86c621c951e932020d3e0"
+  },
+  {
+    "type": "cask",
+    "name": "localsr",
+    "version": "0.6.4-beta",
+    "desc": "Offline image and video upscaler",
+    "homepage": "https://localsr.com/",
+    "date": "2026-11-29T23:58:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/l/localsr.rb",
+    "commit_sha": "e61d0c108f5d73b7a5a31fdcfc05eb00608c8582"
+  },
+  {
+    "type": "cask",
+    "name": "anicraft",
+    "version": "0.3.0",
+    "desc": "2D animation editor",
+    "homepage": "https://github.com/storytold/anicraft",
+    "date": "2026-11-30T04:20:07Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/anicraft.rb",
+    "commit_sha": "a0ebcf61e9ae0cf8575fc94b10ab6c7a962c2227"
+  },
+  {
+    "type": "cask",
+    "name": "texturecraft",
+    "version": "0.6.1",
+    "desc": "3D texture painting tool",
+    "homepage": "https://github.com/storytold/texturecraft",
+    "date": "2026-11-30T04:21:48Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/texturecraft.rb",
+    "commit_sha": "63b6635dd5dba2b7b8fa1b03095fbde90c77c144"
+  },
+  {
+    "type": "cask",
+    "name": "materialcraft",
+    "version": "0.4.1",
+    "desc": "Node-based procedural material designer",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "date": "2026-11-30T04:48:20Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/materialcraft.rb",
+    "commit_sha": "c710b2842280247c1818f32b9e8fb8d5572e1bbe"
+  },
+  {
+    "type": "cask",
+    "name": "bambusuite",
+    "version": "01.06.00.00,20261103_165339_121",
+    "desc": "Software for laser cutting, blade cutting and pen drawing",
+    "homepage": "https://bambulab.com/en/download/suite",
+    "date": "2026-11-30T10:13:15Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/bambusuite.rb",
+    "commit_sha": "12e54154c6a962d2212aabf8dd17ebb451b3b4d2"
+  },
+  {
+    "type": "cask",
+    "name": "bibigpt",
+    "version": "4.847.0",
+    "desc": "AI video and audio summariser",
+    "homepage": "https://bibigpt.co/",
+    "date": "2026-11-30T16:47:21Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/bibigpt.rb",
+    "commit_sha": "77e277671af15b943e095afb5cadd90644edd5c7"
+  },
+  {
+    "type": "cask",
+    "name": "tabletist",
+    "version": "0.8.0",
+    "desc": "Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files",
+    "homepage": "https://igor.works/tabletist/",
+    "date": "2026-11-30T18:19:12Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/tabletist.rb",
+    "commit_sha": "5ac39f6c550e8ce6267921df9be238011589fc13"
+  },
+  {
+    "type": "cask",
+    "name": "avec",
+    "version": "1.0.1",
+    "desc": "Email client for Gmail",
+    "homepage": "https://www.avec.ai/",
+    "date": "2026-11-30T18:29:18Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/avec.rb",
+    "commit_sha": "23fce68da1d29aae69c42e257ed00bd046080743"
   }
 ]
