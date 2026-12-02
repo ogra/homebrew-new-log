@@ -152203,5 +152203,159 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/a/avec.rb",
     "commit_sha": "23fce68da1d29aae69c42e257ed00bd046080743"
+  },
+  {
+    "type": "formula",
+    "name": "botan@2",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/b/botan@2.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-wrangler",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-wrangler.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "libxml++@5",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libxml++@5.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "parrot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/parrot.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "swfmill",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/swfmill.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "trimmomatic",
+    "version": "0.41",
+    "desc": "Flexible read trimming tool for Illumina NGS data",
+    "homepage": "https://github.com/usadellab/Trimmomatic",
+    "date": "2026-12-01T04:43:13Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/trimmomatic.rb",
+    "commit_sha": "e582206dfb8abea8cf28968a24c2d686bc431307"
+  },
+  {
+    "type": "formula",
+    "name": "trinity",
+    "version": "2.16.5",
+    "desc": "RNA-Seq de novo transcriptome assembler",
+    "homepage": "https://github.com/trinityrnaseq/trinityrnaseq/wiki",
+    "date": "2026-12-01T08:46:27Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/trinity.rb",
+    "commit_sha": "1e44c344f7be5e3d82a2e263066dc0f64203ee36"
+  },
+  {
+    "type": "cask",
+    "name": "motty",
+    "version": "0.4.51",
+    "desc": "SSH and SFTP client",
+    "homepage": "https://motty.page/",
+    "date": "2026-12-01T03:57:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/motty.rb",
+    "commit_sha": "1d30ba4445e330dec7e37bf9e607fe5f59ba5927"
+  },
+  {
+    "type": "cask",
+    "name": "dfcf",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/dfcf.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "cask",
+    "name": "font-lxgw-fasmartgothic",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/font/font-l/font-lxgw-fasmartgothic.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "cask",
+    "name": "font-lxgw-heartserif",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/font/font-l/font-lxgw-heartserif.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "cask",
+    "name": "microsoft-365-copilot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/microsoft-365-copilot.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "cask",
+    "name": "superset",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/superset.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "cask",
+    "name": "tinyhand",
+    "version": "1.1.0",
+    "desc": "Hand on a stick for pointing at things on the screen",
+    "homepage": "https://tinyhand.app/",
+    "date": "2026-12-01T12:15:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/tinyhand.rb",
+    "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
   }
 ]
