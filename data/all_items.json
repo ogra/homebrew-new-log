@@ -152357,5 +152357,181 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/t/tinyhand.rb",
     "commit_sha": "dbd7eba9bac4006a84bd828472477397a65f0a4d"
+  },
+  {
+    "type": "formula",
+    "name": "ansible@9",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ansible@9.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "archgw",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/archgw.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "botan@2",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/b/botan@2.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-wrangler",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-wrangler.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "dotnet@6",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/d/dotnet@6.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "hister",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/h/hister.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "libxml++@5",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libxml++@5.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "mitos",
+    "version": "0.2.1",
+    "desc": "Fast and minimal text editor",
+    "homepage": "https://mitos.computer",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/mitos.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "parrot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/parrot.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "postgresql@12",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/postgresql@12.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "rethinkdb",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/r/rethinkdb.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "swfmill",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-01T10:15:33Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/swfmill.rb",
+    "commit_sha": "45be6412ad9cf0101bf8e00ee05d7317f67662c4"
+  },
+  {
+    "type": "formula",
+    "name": "plumesign",
+    "version": "2.7.3",
+    "desc": "Code signing and Mach-O inspection tool for iOS apps",
+    "homepage": "https://github.com/claration/impactor",
+    "date": "2026-12-01T16:25:46Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/plumesign.rb",
+    "commit_sha": "f731312eebafe3139d0b5fd5df86886396fb4215"
+  },
+  {
+    "type": "cask",
+    "name": "pruneo",
+    "version": "1.6.1",
+    "desc": "Disk cleaner that quarantines files before deleting them",
+    "homepage": "https://pruneo.app/",
+    "date": "2026-12-01T10:34:19Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/pruneo.rb",
+    "commit_sha": "b9923a1816df85d0caea22f540fd9063f98e6f29"
+  },
+  {
+    "type": "cask",
+    "name": "asyar",
+    "version": "0.1.2",
+    "desc": "Extensible launcher and productivity toolbox",
+    "homepage": "https://asyar.org/",
+    "date": "2026-12-02T09:28:13Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/asyar.rb",
+    "commit_sha": "8dc91a32bcae4f591eba15aab9a3a5c55b68beb7"
+  },
+  {
+    "type": "cask",
+    "name": "craft-anything",
+    "version": "0.6.1",
+    "desc": "Reverse-engineering and app rebuilding tool",
+    "homepage": "https://getartcraft.com/apps/craft-anything",
+    "date": "2026-12-02T11:12:21Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/craft-anything.rb",
+    "commit_sha": "17436acbed7cb16a9de875f15a4621d01a4d122d"
   }
 ]
