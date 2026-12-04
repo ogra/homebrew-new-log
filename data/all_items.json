@@ -152533,5 +152533,148 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/c/craft-anything.rb",
     "commit_sha": "17436acbed7cb16a9de875f15a4621d01a4d122d"
+  },
+  {
+    "type": "formula",
+    "name": "ansible@9",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T14:07:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ansible@9.rb",
+    "commit_sha": "08e0770b8413df4841328a62255cbf464cb74e6a"
+  },
+  {
+    "type": "formula",
+    "name": "maas-client",
+    "version": "3.8.0",
+    "desc": "Command-line client for Canonical MAAS",
+    "homepage": "https://canonical.com/maas",
+    "date": "2026-12-03T14:07:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/maas-client.rb",
+    "commit_sha": "08e0770b8413df4841328a62255cbf464cb74e6a"
+  },
+  {
+    "type": "formula",
+    "name": "archgw",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/archgw.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "botan@2",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/b/botan@2.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-wrangler",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-wrangler.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "hister",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/h/hister.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "libxml++@5",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libxml++@5.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "parrot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/parrot.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "postgresql@12",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/postgresql@12.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "songrec",
+    "version": "0.8.4",
+    "desc": "Open-source, cross-platform Shazam client with a GUI",
+    "homepage": "https://songrec.fossplant.re/",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/songrec.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "formula",
+    "name": "swfmill",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T18:47:56Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/swfmill.rb",
+    "commit_sha": "1437cc2fb847c27888a55198d15419d34c5e9eb3"
+  },
+  {
+    "type": "cask",
+    "name": "network-share-mounter",
+    "version": "4.2.2",
+    "desc": "Automatically mounts SMB, AFP, and WebDAV network shares",
+    "homepage": "https://www.nsm.faumac.rrze.de/",
+    "date": "2026-12-03T08:26:07Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/network-share-mounter.rb",
+    "commit_sha": "c710c3e0618950795a979dacc4167a6e26db5cf0"
+  },
+  {
+    "type": "cask",
+    "name": "rex-app",
+    "version": "1.0.0,2275",
+    "desc": "Terminal multiplexer with persistent sessions",
+    "homepage": "https://www.superlogical.com/rex",
+    "date": "2026-12-03T18:23:49Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/rex-app.rb",
+    "commit_sha": "1573ad152303bf0954064513553f28e34ae3c623"
   }
 ]
