@@ -152676,5 +152676,181 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/r/rex-app.rb",
     "commit_sha": "1573ad152303bf0954064513553f28e34ae3c623"
+  },
+  {
+    "type": "formula",
+    "name": "ansible@9",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ansible@9.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "archgw",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/archgw.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "botan@2",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/b/botan@2.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-wrangler",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-wrangler.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "libxml++@5",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libxml++@5.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "parrot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/parrot.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "formula",
+    "name": "swfmill",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:27:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/swfmill.rb",
+    "commit_sha": "51a34b3b23b67ed9e7c41af21c618e98cd5ac330"
+  },
+  {
+    "type": "cask",
+    "name": "cc-pocket",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T03:02:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/cc-pocket.rb",
+    "commit_sha": "22583f2f60cc684d62c0799fd1ae5ca52c1612c1"
+  },
+  {
+    "type": "cask",
+    "name": "numara",
+    "version": "8.2.0",
+    "desc": "Notepad calculator",
+    "homepage": "https://numara.io/",
+    "date": "2026-12-03T03:02:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/numara.rb",
+    "commit_sha": "22583f2f60cc684d62c0799fd1ae5ca52c1612c1"
+  },
+  {
+    "type": "cask",
+    "name": "fluxdown",
+    "version": "0.6.10",
+    "desc": "Multi-protocol download manager",
+    "homepage": "https://fluxdown.com/",
+    "date": "2026-12-03T11:29:01Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/fluxdown.rb",
+    "commit_sha": "ac8feb78cd30f413edbfe783317a9df2d5eb89f3"
+  },
+  {
+    "type": "cask",
+    "name": "cloudroom",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-03T20:23:26Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/cloudroom.rb",
+    "commit_sha": "5222f04c9691a60d5d302effcb4de8dd165ba162"
+  },
+  {
+    "type": "cask",
+    "name": "oxideterm",
+    "version": "2.5.0",
+    "desc": "SSH client and terminal emulator",
+    "homepage": "https://oxideterm.app/",
+    "date": "2026-12-04T04:37:26Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/oxideterm.rb",
+    "commit_sha": "8fef59f2f246babd4297eca162972afe61acbd14"
+  },
+  {
+    "type": "cask",
+    "name": "scape",
+    "version": "0.61.1333",
+    "desc": "Email client with an AI assistant",
+    "homepage": "https://scape.app/",
+    "date": "2026-12-04T09:55:22Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/scape.rb",
+    "commit_sha": "c56a2c3326a5e0eb037802f06b55fe303b019286"
+  },
+  {
+    "type": "cask",
+    "name": "quiet-md",
+    "version": "0.2.1",
+    "desc": "Markdown editor",
+    "homepage": "https://quiet.md/",
+    "date": "2026-12-04T10:46:01Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/q/quiet-md.rb",
+    "commit_sha": "41e8aba4fe4f3442ac8eb6b6d63608ebb38ed7e1"
+  },
+  {
+    "type": "cask",
+    "name": "rex-app@snapshot",
+    "version": "1.0.1,2302",
+    "desc": "Terminal multiplexer with persistent sessions",
+    "homepage": "https://www.superlogical.com/rex",
+    "date": "2026-12-04T13:56:48Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/rex-app@snapshot.rb",
+    "commit_sha": "82a00c89c4acc9e7feb83dd5d2424576a6bcef43"
+  },
+  {
+    "type": "cask",
+    "name": "snowflake-odbc",
+    "version": "4.4.0",
+    "desc": "ODBC driver for connecting to Snowflake",
+    "homepage": "https://docs.snowflake.com/en/developer-guide/odbc/odbc",
+    "date": "2026-12-04T16:15:41Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/snowflake-odbc.rb",
+    "commit_sha": "86cd80dbd561d8e057e65e091c749e554594ecce"
   }
 ]
