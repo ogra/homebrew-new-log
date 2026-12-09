@@ -153765,5 +153765,82 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/o/openworker.rb",
     "commit_sha": "3f0efbc9e89e1c59e68a1c2fd06d77cf1640fc8c"
+  },
+  {
+    "type": "cask",
+    "name": "little-snitch@6",
+    "version": "6.6",
+    "desc": "Host-based application firewall",
+    "homepage": "https://www.obdev.at/products/littlesnitch/index.html",
+    "date": "2026-12-07T15:44:33Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/l/little-snitch@6.rb",
+    "commit_sha": "e457418e2484a9630dcb61c2f836f092a38cffa8"
+  },
+  {
+    "type": "cask",
+    "name": "qoder-cn",
+    "version": "0.6.6",
+    "desc": "Agentic coding platform (China edition)",
+    "homepage": "https://qoder.cn/",
+    "date": "2026-12-08T02:29:48Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/q/qoder-cn.rb",
+    "commit_sha": "18104bf773018ae526dad4ca126e8ebdc6ccfb6c"
+  },
+  {
+    "type": "cask",
+    "name": "paperback",
+    "version": "1.1.0",
+    "desc": "Accessible ebook and document reader",
+    "homepage": "https://paperback.dev/",
+    "date": "2026-12-08T04:27:44Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/paperback.rb",
+    "commit_sha": "e43f78ad7c471b60f6cedfb2108fa1de7d414a41"
+  },
+  {
+    "type": "cask",
+    "name": "khua",
+    "version": "0.9.0",
+    "desc": "Video player",
+    "homepage": "https://khua.app/",
+    "date": "2026-12-08T04:37:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/k/khua.rb",
+    "commit_sha": "118c19d7520e96fec744a89b029a1482abe29dbb"
+  },
+  {
+    "type": "cask",
+    "name": "mailx",
+    "version": "0.7.1",
+    "desc": "Email client",
+    "homepage": "https://mailxapp.com/",
+    "date": "2026-12-08T07:40:06Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/mailx.rb",
+    "commit_sha": "5fba2240d7592432649dfed161407a780cc3249a"
+  },
+  {
+    "type": "cask",
+    "name": "programmabletooltip",
+    "version": "4.1.0",
+    "desc": "Tooltip with user-defined actions for text selected in any app",
+    "homepage": "https://programmabletooltip.com/",
+    "date": "2026-12-08T08:35:41Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/programmabletooltip.rb",
+    "commit_sha": "a4838f8cf001845dbb05c845c51fdc6cdd4be954"
+  },
+  {
+    "type": "cask",
+    "name": "ohmyshot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-08T20:29:20Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/ohmyshot.rb",
+    "commit_sha": "a3e51312cdc81945af83c39630b81c5b901f89c7"
   }
 ]
