@@ -154084,5 +154084,38 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/c/cmdr.rb",
     "commit_sha": "884eb93b1e4034e8e8d3c728d9fbbccbb023be7d"
+  },
+  {
+    "type": "formula",
+    "name": "workerd",
+    "version": "1.20261006.1",
+    "desc": "JavaScript and WebAssembly runtime for Cloudflare Workers",
+    "homepage": "https://github.com/cloudflare/workerd",
+    "date": "2026-12-10T01:39:18Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/w/workerd.rb",
+    "commit_sha": "b5861110c5a20c8a62b0e884936e6d5770ffa51a"
+  },
+  {
+    "type": "cask",
+    "name": "ellipsus",
+    "version": "0.1.15",
+    "desc": "Collaborative writing tool",
+    "homepage": "https://ellipsus.com/",
+    "date": "2026-12-09T20:12:05Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/ellipsus.rb",
+    "commit_sha": "63daa37a35b20b04bae2dab8c9fad8f9ce74baa9"
+  },
+  {
+    "type": "cask",
+    "name": "punkto",
+    "version": "0.1.1",
+    "desc": "Menu bar item hider",
+    "homepage": "https://www.getthaw.app/punkto",
+    "date": "2026-12-10T02:26:56Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/punkto.rb",
+    "commit_sha": "3c3f9254653528b62c3b67003480a94e39751736"
   }
 ]
