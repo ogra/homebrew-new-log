@@ -154117,5 +154117,60 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/p/punkto.rb",
     "commit_sha": "3c3f9254653528b62c3b67003480a94e39751736"
+  },
+  {
+    "type": "formula",
+    "name": "deckcraft-cli",
+    "version": "0.20.0",
+    "desc": "Headless DeckCraft CLI and MCP server to convert and script presentations",
+    "homepage": "https://getartcraft.com/apps/deckcraft",
+    "date": "2026-12-10T15:14:39Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/d/deckcraft-cli.rb",
+    "commit_sha": "3d6f719f7390a68faa783bbbd35da3f9bc91200d"
+  },
+  {
+    "type": "formula",
+    "name": "gx",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-11T15:57:09Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gx.rb",
+    "commit_sha": "48018a3f058208484cbd503b66cef48155dc9e1e"
+  },
+  {
+    "type": "formula",
+    "name": "multiqc",
+    "version": "1.35",
+    "desc": "Aggregate bioinformatics analysis results across many samples into one report",
+    "homepage": "https://multiqc.info/",
+    "date": "2026-12-11T15:57:09Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/multiqc.rb",
+    "commit_sha": "48018a3f058208484cbd503b66cef48155dc9e1e"
+  },
+  {
+    "type": "formula",
+    "name": "cli-printing-press",
+    "version": "4.36.2",
+    "desc": "Generate Go CLIs and MCP servers from OpenAPI specs and API docs",
+    "homepage": "https://github.com/mvanhorn/cli-printing-press",
+    "date": "2026-12-11T15:57:16Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cli-printing-press.rb",
+    "commit_sha": "356e2176bf144b9eeef9791391b2488d7b848200"
+  },
+  {
+    "type": "cask",
+    "name": "hark",
+    "version": "0.1.28",
+    "desc": "AI assistant",
+    "homepage": "https://hark.com/mac",
+    "date": "2026-12-10T21:40:27Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/h/hark.rb",
+    "commit_sha": "7a9effb41e4c863fd852dd44b74ae8b59b7b851f"
   }
 ]
