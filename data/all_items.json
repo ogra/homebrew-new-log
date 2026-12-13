@@ -154172,5 +154172,115 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/h/hark.rb",
     "commit_sha": "7a9effb41e4c863fd852dd44b74ae8b59b7b851f"
+  },
+  {
+    "type": "formula",
+    "name": "tgv",
+    "version": "0.5.0",
+    "desc": "Terminal genome browser with vim-like motions",
+    "homepage": "https://github.com/zeqianli/tgv",
+    "date": "2026-12-11T19:55:24Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/tgv.rb",
+    "commit_sha": "10199ca248c7ba0bbe42b187a03378041b194135"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-cli",
+    "version": "1.1.0",
+    "desc": "Official CLI for the Cloudflare API and developer platform",
+    "homepage": "https://developers.cloudflare.com/cf/",
+    "date": "2026-12-12T02:54:29Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-cli.rb",
+    "commit_sha": "50d9dbba1d42eb5dceac0aa850d18b8d7a545d0d"
+  },
+  {
+    "type": "formula",
+    "name": "gnome-themes-extra",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-12T04:47:03Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gnome-themes-extra.rb",
+    "commit_sha": "4462e5b1c7f949dcfa3f8416342a4a0d4fc9af4c"
+  },
+  {
+    "type": "formula",
+    "name": "gx",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-12T13:51:26Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gx.rb",
+    "commit_sha": "88fdfa115d87382ab8bdf53b08894f7965452453"
+  },
+  {
+    "type": "formula",
+    "name": "mddog",
+    "version": "1.15.0",
+    "desc": "GitHub-style terminal Markdown viewer with big headings, diagrams, and math",
+    "homepage": "https://github.com/qu8n/mddog",
+    "date": "2026-12-12T13:51:26Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/mddog.rb",
+    "commit_sha": "88fdfa115d87382ab8bdf53b08894f7965452453"
+  },
+  {
+    "type": "formula",
+    "name": "lux-cli",
+    "version": "0.55.6",
+    "desc": "Luxurious package manager for Lua and Luau",
+    "homepage": "https://lux.lumen-labs.org",
+    "date": "2026-12-12T20:25:39Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/l/lux-cli.rb",
+    "commit_sha": "b12f309db76ee7e02ed5546adbf064d6ee1f1ea1"
+  },
+  {
+    "type": "cask",
+    "name": "webspace",
+    "version": "0.5.1",
+    "desc": "Site-specific browser for web apps",
+    "homepage": "https://github.com/theoden8/webspace_app",
+    "date": "2026-12-11T00:54:03Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/w/webspace.rb",
+    "commit_sha": "316e5ebd52b185e6774bb6c8c4cb45bb54588bd8"
+  },
+  {
+    "type": "cask",
+    "name": "interviewman",
+    "version": "2.7.16",
+    "desc": "AI interview assistant",
+    "homepage": "https://interviewman.com/",
+    "date": "2026-12-11T13:51:53Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/i/interviewman.rb",
+    "commit_sha": "812b4d2762d1852e44609115750e1c8b1d766fbd"
+  },
+  {
+    "type": "cask",
+    "name": "claude-duet",
+    "version": "1.261212,49017686671",
+    "desc": "Anthropic's AI agent desktop app",
+    "homepage": "https://claude.com/product/claude-duet",
+    "date": "2026-12-12T03:25:13Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/claude-duet.rb",
+    "commit_sha": "b7871eed2debb2f5c4255c7c4dad6c04ea4bdccd"
+  },
+  {
+    "type": "cask",
+    "name": "pickle-app",
+    "version": "1.1.3,202612121125",
+    "desc": "Personal AI agent",
+    "homepage": "https://pickle.com/",
+    "date": "2026-12-12T05:15:53Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/pickle-app.rb",
+    "commit_sha": "955e333c6357c6dbdcb93a82d55265e32ca1d935"
   }
 ]
