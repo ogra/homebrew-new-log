@@ -154557,5 +154557,60 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/s/snug.rb",
     "commit_sha": "3d856ca32438ad126095858511fb6e330e71fcb0"
+  },
+  {
+    "type": "formula",
+    "name": "cadcraft-cli",
+    "version": "0.21.0",
+    "desc": "Headless CADCraft CLI and MCP server to inspect, convert and script drawings",
+    "homepage": "https://getartcraft.com/apps/cadcraft",
+    "date": "2026-12-14T12:57:44Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cadcraft-cli.rb",
+    "commit_sha": "290291a76c77a36fe3d937d3e5c59857a63f1133"
+  },
+  {
+    "type": "cask",
+    "name": "dawn",
+    "version": "0.2.0.556",
+    "desc": "Minecraft launcher and client",
+    "homepage": "https://dawn.gg/",
+    "date": "2026-12-13T20:40:57Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/dawn.rb",
+    "commit_sha": "fe54ccb1fb827364df42c1bc1e312e0c3413c002"
+  },
+  {
+    "type": "cask",
+    "name": "rscode",
+    "version": "1.150.0.1",
+    "desc": "Code editor",
+    "homepage": "https://rscode.app/",
+    "date": "2026-12-13T23:03:14Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/rscode.rb",
+    "commit_sha": "4b03b682277d53e538380323cdcff68ce3598d08"
+  },
+  {
+    "type": "cask",
+    "name": "enviouswispr",
+    "version": "2.6.3",
+    "desc": "On-device voice dictation and meeting notes",
+    "homepage": "https://enviouswispr.com/",
+    "date": "2026-12-14T07:09:56Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/enviouswispr.rb",
+    "commit_sha": "500d4c094baa75b700912ac3d4666f168cfd5f0e"
+  },
+  {
+    "type": "cask",
+    "name": "dante-virtual-soundcard",
+    "version": "4.5.2.3",
+    "desc": "Software audio interface for Dante audio networks",
+    "homepage": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/",
+    "date": "2026-12-14T12:48:14Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/dante-virtual-soundcard.rb",
+    "commit_sha": "a6d3449b9eaeb9b5aebff9b11d54973a884d20a6"
   }
 ]
