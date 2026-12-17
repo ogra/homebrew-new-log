@@ -154711,5 +154711,137 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/d/decimator-ucp.rb",
     "commit_sha": "c29c90fcd6f945c9ec9a8d56de90c7f8320cd66c"
+  },
+  {
+    "type": "formula",
+    "name": "taxonkit",
+    "version": "0.20.0",
+    "desc": "NCBI taxonomy toolkit",
+    "homepage": "https://bioinf.shenwei.me/taxonkit/",
+    "date": "2026-12-16T07:35:10Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/taxonkit.rb",
+    "commit_sha": "d916e846e51ec3401ca9cc97c97b7c0790365862"
+  },
+  {
+    "type": "formula",
+    "name": "cgreen",
+    "version": "1.7.2",
+    "desc": "Modern, readable & portable unit testing & mocking for C and C++",
+    "homepage": "https://github.com/cgreen-devs/cgreen",
+    "date": "2026-12-16T09:37:29Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cgreen.rb",
+    "commit_sha": "c7902a945cdb5fe20347d895832749c9b3627527"
+  },
+  {
+    "type": "formula",
+    "name": "runyte",
+    "version": "0.5.0",
+    "desc": "Terminal workspace built around a modal text editor",
+    "homepage": "https://runyte.com",
+    "date": "2026-12-16T16:00:16Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/r/runyte.rb",
+    "commit_sha": "c59b12af3e816706bc4a7a1104e282e81ad8e62a"
+  },
+  {
+    "type": "cask",
+    "name": "autoclip",
+    "version": "1.7.7",
+    "desc": "Create video highlights and compilations with AI",
+    "homepage": "https://autoclip.tv/",
+    "date": "2026-12-15T14:15:10Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/autoclip.rb",
+    "commit_sha": "8f979729cd94a0565abf35de274e45c4686c2547"
+  },
+  {
+    "type": "cask",
+    "name": "meta-quest-remote-desktop",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-15T14:15:10Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/meta-quest-remote-desktop.rb",
+    "commit_sha": "8f979729cd94a0565abf35de274e45c4686c2547"
+  },
+  {
+    "type": "cask",
+    "name": "ntfstool",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-15T14:15:10Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/ntfstool.rb",
+    "commit_sha": "8f979729cd94a0565abf35de274e45c4686c2547"
+  },
+  {
+    "type": "cask",
+    "name": "backglow",
+    "version": "1.2.2",
+    "desc": "Menu bar app to control the glowing logo on the MacBook Pro",
+    "homepage": "https://backglow.app/",
+    "date": "2026-12-15T21:53:22Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/backglow.rb",
+    "commit_sha": "c65badb95f3dbafe4222c5a2599e691f076f72e1"
+  },
+  {
+    "type": "cask",
+    "name": "kettu",
+    "version": "0.1.78",
+    "desc": "Workspace for running multiple coding agents side by side",
+    "homepage": "https://www.kettu.sh/",
+    "date": "2026-12-16T02:33:22Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/k/kettu.rb",
+    "commit_sha": "d0f3712aa8cdf3a62c923dac1c96509a933d37de"
+  },
+  {
+    "type": "cask",
+    "name": "editroom",
+    "version": "1.3.7",
+    "desc": "Video editor",
+    "homepage": "https://robbietilton.com/editroom",
+    "date": "2026-12-16T05:17:48Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/editroom.rb",
+    "commit_sha": "96becb184bbe22eb3686c067bf637c68bc500a82"
+  },
+  {
+    "type": "cask",
+    "name": "omnigent",
+    "version": "0.26.0",
+    "desc": "Run and orchestrate AI coding agents",
+    "homepage": "https://omnigent.ai/",
+    "date": "2026-12-16T15:11:49Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/omnigent.rb",
+    "commit_sha": "57a4aac925603a6d894c20eecbfdc4eeea5f620c"
+  },
+  {
+    "type": "cask",
+    "name": "suzuri",
+    "version": "0.8.2",
+    "desc": "Writing environment built on Zed",
+    "homepage": "https://suzuri.ai/",
+    "date": "2026-12-16T15:56:52Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/suzuri.rb",
+    "commit_sha": "3505a745ca0315d2029468ae7770b17db1b2d367"
+  },
+  {
+    "type": "cask",
+    "name": "inputconfig",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-16T21:54:44Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/i/inputconfig.rb",
+    "commit_sha": "7ea8029ab920fa4f03decfaa2c462fe34f2805a5"
   }
 ]
