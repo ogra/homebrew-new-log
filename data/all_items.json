@@ -154843,5 +154843,38 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/i/inputconfig.rb",
     "commit_sha": "7ea8029ab920fa4f03decfaa2c462fe34f2805a5"
+  },
+  {
+    "type": "formula",
+    "name": "terrahour",
+    "version": "1.0.9",
+    "desc": "World clock for the terminal with a day and night map and a 24-hour timeline",
+    "homepage": "https://acoci86.github.io/terrahour/",
+    "date": "2026-12-16T19:17:50Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/terrahour.rb",
+    "commit_sha": "db30b715335f787b7d0fa1b017bc8316b7385a6e"
+  },
+  {
+    "type": "formula",
+    "name": "cve-lite-cli",
+    "version": "1.48.0",
+    "desc": "Vulnerability scanner for JavaScript and TypeScript dependencies",
+    "homepage": "https://owasp.org/cve-lite-cli",
+    "date": "2026-12-17T00:40:01Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cve-lite-cli.rb",
+    "commit_sha": "8632c2c2c2939e4734d95cffe2aacb085ef801b5"
+  },
+  {
+    "type": "cask",
+    "name": "vmpal",
+    "version": "0.137",
+    "desc": "Virtual machine manager",
+    "homepage": "https://vmpal.com/",
+    "date": "2026-12-17T07:51:25Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/v/vmpal.rb",
+    "commit_sha": "900d6414eea740e64027b58fbb1c4fea70d00d57"
   }
 ]
