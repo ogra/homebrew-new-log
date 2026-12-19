@@ -154876,5 +154876,49 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/v/vmpal.rb",
     "commit_sha": "900d6414eea740e64027b58fbb1c4fea70d00d57"
+  },
+  {
+    "type": "formula",
+    "name": "python-sbom",
+    "version": "0.7.0",
+    "desc": "SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels",
+    "homepage": "https://python-sbom.readthedocs.io/en/latest/",
+    "date": "2026-12-18T06:42:10Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/python-sbom.rb",
+    "commit_sha": "f17136cd75f56fee94fd4c721377b2c59e93bb0f"
+  },
+  {
+    "type": "formula",
+    "name": "pyperf",
+    "version": "2.11.0",
+    "desc": "Toolkit to run Python benchmarks",
+    "homepage": "https://pyperf.readthedocs.io/en/latest/",
+    "date": "2026-12-18T06:44:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/pyperf.rb",
+    "commit_sha": "0a086ce3a038ed6631eaa281aa8364f583945fff"
+  },
+  {
+    "type": "formula",
+    "name": "texturecraft-cli",
+    "version": "0.7.4",
+    "desc": "Headless TextureCraft CLI and MCP server to build, bake and export textures",
+    "homepage": "https://getartcraft.com/apps/texturecraft",
+    "date": "2026-12-18T10:12:11Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/texturecraft-cli.rb",
+    "commit_sha": "e4681a3ab680395ff31778ec950e17e3ea3bf3a5"
+  },
+  {
+    "type": "cask",
+    "name": "raycast-agents",
+    "version": "0.12.2.0,32c11160e3f",
+    "desc": "Client for AI coding agents",
+    "homepage": "https://www.raycast.com/agents",
+    "date": "2026-12-18T10:49:39Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/raycast-agents.rb",
+    "commit_sha": "25a72a287cb0a30c04bbce0839d7846dc85c4f02"
   }
 ]
