@@ -154920,5 +154920,82 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/r/raycast-agents.rb",
     "commit_sha": "25a72a287cb0a30c04bbce0839d7846dc85c4f02"
+  },
+  {
+    "type": "formula",
+    "name": "pynitrokey",
+    "version": "0.15.1",
+    "desc": "Python client for Nitrokey devices",
+    "homepage": "https://github.com/Nitrokey/pynitrokey",
+    "date": "2026-12-18T04:06:38Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/pynitrokey.rb",
+    "commit_sha": "76a6e88587d7d7f191c5f8a49b2fbe47abe5d855"
+  },
+  {
+    "type": "formula",
+    "name": "ast-bro",
+    "version": "4.12.0",
+    "desc": "Fast AST-based code navigation, search, rewrite, and log squeezing",
+    "homepage": "https://github.com/aeroxy/ast-bro",
+    "date": "2026-12-19T05:09:43Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ast-bro.rb",
+    "commit_sha": "c2a8d2cedf667da4f3cd17c4fb5c103d96c3a891"
+  },
+  {
+    "type": "formula",
+    "name": "rclip",
+    "version": "5.0.2",
+    "desc": "Local, offline image search for the terminal",
+    "homepage": "https://github.com/yurijmikhalevich/rclip",
+    "date": "2026-12-19T07:14:57Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/r/rclip.rb",
+    "commit_sha": "f61de4d8f609d8b79a66726a1bd01889e82ad7f9"
+  },
+  {
+    "type": "formula",
+    "name": "f5c",
+    "version": "1.7",
+    "desc": "Methylation calling and event alignment for nanopore sequencing data",
+    "homepage": "https://hasindu2008.github.io/f5c/",
+    "date": "2026-12-19T09:46:29Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/f/f5c.rb",
+    "commit_sha": "bcf6773b65c8694f6cc8abc9f8d55d131bb6b837"
+  },
+  {
+    "type": "cask",
+    "name": "msty-handy",
+    "version": "1.0.7,137",
+    "desc": "Collection of offline utilities",
+    "homepage": "https://handy.msty.ai/",
+    "date": "2026-12-18T00:48:54Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/msty-handy.rb",
+    "commit_sha": "9166c188100a4b9976c4ca0cf72fbe8efb8bcfc5"
+  },
+  {
+    "type": "cask",
+    "name": "chatcut",
+    "version": "0.12.23",
+    "desc": "Video editor controlled through chat",
+    "homepage": "https://chatcut.io/",
+    "date": "2026-12-18T16:42:53Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/chatcut.rb",
+    "commit_sha": "4fef99340854bfe522ebed6edc0435e31c58adbf"
+  },
+  {
+    "type": "cask",
+    "name": "strata-files",
+    "version": "0.9.1",
+    "desc": "Dual-pane file manager",
+    "homepage": "https://stratafiles.app/",
+    "date": "2026-12-19T12:47:48Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/strata-files.rb",
+    "commit_sha": "cd5dfa118a7108145a2f735c482cfa685cef86b6"
   }
 ]
