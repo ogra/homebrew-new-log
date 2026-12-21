@@ -154997,5 +154997,159 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/s/strata-files.rb",
     "commit_sha": "cd5dfa118a7108145a2f735c482cfa685cef86b6"
+  },
+  {
+    "type": "formula",
+    "name": "materialcraft-cli",
+    "version": "0.5.1",
+    "desc": "Headless MaterialCraft CLI and MCP server to cook, export and render materials",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "date": "2026-12-19T22:31:25Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/m/materialcraft-cli.rb",
+    "commit_sha": "bcf204a74bdb8b654ebdce947cdc682d0f8846fe"
+  },
+  {
+    "type": "formula",
+    "name": "darkline-cli",
+    "version": "1.2.0",
+    "desc": "Command-line tools for PDFs",
+    "homepage": "https://anoma.ly/darkline/",
+    "date": "2026-12-20T03:48:34Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/d/darkline-cli.rb",
+    "commit_sha": "fca31f56a5c9b95b51d9469a3aad235d432178a4"
+  },
+  {
+    "type": "formula",
+    "name": "textql",
+    "version": "2.1.0",
+    "desc": "Execute SQL against structured text like CSV or TSV",
+    "homepage": "https://dinedal.github.io/textql/",
+    "date": "2026-12-20T10:22:20Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/textql.rb",
+    "commit_sha": "41c7399ef37dba2e99cb42b4806de8bbdda24a50"
+  },
+  {
+    "type": "formula",
+    "name": "seven-kingdoms-ambition",
+    "version": "3.2.16",
+    "desc": "Real-time strategy game, based on 7K:AA by Trevor Chan of Enlight Software",
+    "homepage": "https://sourceforge.net/projects/seven-kingdoms-ambition/",
+    "date": "2026-12-20T11:36:51Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/seven-kingdoms-ambition.rb",
+    "commit_sha": "b77901063c4d5a06c66e19d51b6ddb1a3b0b07d9"
+  },
+  {
+    "type": "cask",
+    "name": "darkline",
+    "version": "1.2.0",
+    "desc": "PDF reader and editor",
+    "homepage": "https://anoma.ly/darkline/",
+    "date": "2026-12-19T06:51:36Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/darkline.rb",
+    "commit_sha": "9267c4f69bde1ce7b739e715cd366399875008e7"
+  },
+  {
+    "type": "cask",
+    "name": "tauon",
+    "version": "15.2.0",
+    "desc": "Music player",
+    "homepage": "https://tauonmusicbox.rocks/",
+    "date": "2026-12-19T11:00:56Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/tauon.rb",
+    "commit_sha": "0d84c840d009116a43e6cbffb29ab91be2b74be2"
+  },
+  {
+    "type": "cask",
+    "name": "mrbizarro-phosphene",
+    "version": "5.1.0",
+    "desc": "AI video, image, speech and music generator",
+    "homepage": "https://phosphene.video/",
+    "date": "2026-12-19T12:08:09Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/mrbizarro-phosphene.rb",
+    "commit_sha": "57a4345d456bb77e9b4e4c667f0bf6c184c58d93"
+  },
+  {
+    "type": "cask",
+    "name": "parallel-code",
+    "version": "6.0.1",
+    "desc": "Workspace for running coding agents in parallel git worktrees",
+    "homepage": "https://parallelcode.app/",
+    "date": "2026-12-19T19:40:06Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/parallel-code.rb",
+    "commit_sha": "aeaaf72583c1d77af7a560f47e506a07e44f774e"
+  },
+  {
+    "type": "cask",
+    "name": "patchy",
+    "version": "1.58",
+    "desc": "Layered image editor",
+    "homepage": "https://github.com/SethRobinson/Patchy",
+    "date": "2026-12-19T22:47:23Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/patchy.rb",
+    "commit_sha": "cd89051cba52b6e4877f870b4bbf7dfde1480ee5"
+  },
+  {
+    "type": "cask",
+    "name": "drivecraft",
+    "version": "0.29.0",
+    "desc": "Sync client for OneDrive, Dropbox, Box and other cloud storage services",
+    "homepage": "https://drivecraft.fabrizioballiano.com/",
+    "date": "2026-12-20T01:29:21Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/drivecraft.rb",
+    "commit_sha": "1f57dbdc70100a99821cfb30e676f03a988a8160"
+  },
+  {
+    "type": "cask",
+    "name": "yab",
+    "version": "0.63.0,202612181321",
+    "desc": "Web browser with built-in AI agents",
+    "homepage": "https://yetanotherbrowser.com/",
+    "date": "2026-12-20T10:52:44Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/y/yab.rb",
+    "commit_sha": "69913fac49931e7231bc36a10c6767b8a79fc37b"
+  },
+  {
+    "type": "cask",
+    "name": "crypt",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-20T11:47:24Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/crypt.rb",
+    "commit_sha": "92238f66e8afb120fdaec3a3ee1a8c62e5fa41d3"
+  },
+  {
+    "type": "cask",
+    "name": "diffcode",
+    "version": "0.48.0",
+    "desc": "Git diff viewer and commit tool",
+    "homepage": "https://ihou.github.io/DiffCode/",
+    "date": "2026-12-20T13:47:39Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/diffcode.rb",
+    "commit_sha": "3a0195fe963c5e5d67ae88595647ecd7bbf35cbb"
+  },
+  {
+    "type": "cask",
+    "name": "easyeda-pro",
+    "version": "4.1.128",
+    "desc": "PCB and schematic design tool",
+    "homepage": "https://pro.easyeda.com/",
+    "date": "2026-12-20T16:43:35Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/easyeda-pro.rb",
+    "commit_sha": "d6e7631fc80e2a99261265ef4ee433eeef5889bf"
   }
 ]
