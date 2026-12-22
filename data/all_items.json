@@ -155151,5 +155151,181 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/e/easyeda-pro.rb",
     "commit_sha": "d6e7631fc80e2a99261265ef4ee433eeef5889bf"
+  },
+  {
+    "type": "formula",
+    "name": "darnit",
+    "version": "0.1.1",
+    "desc": "MCP server and CLI for declarative compliance auditing of software projects",
+    "homepage": "https://github.com/darnitdevorg/darnit",
+    "date": "2026-12-20T07:04:19Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/d/darnit.rb",
+    "commit_sha": "d42e330568de23fa820513f3303fed9249912ad3"
+  },
+  {
+    "type": "formula",
+    "name": "zsh-history-enquirer",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-20T07:04:19Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/z/zsh-history-enquirer.rb",
+    "commit_sha": "d42e330568de23fa820513f3303fed9249912ad3"
+  },
+  {
+    "type": "cask",
+    "name": "op-studio",
+    "version": "0.10.0",
+    "desc": "Vector design, prototyping and 3D modelling tool",
+    "homepage": "https://op.zseven.tech/",
+    "date": "2026-12-20T12:19:16Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/op-studio.rb",
+    "commit_sha": "9a50d0fbf92d3de4bf5013acf784ec1360605f97"
+  },
+  {
+    "type": "cask",
+    "name": "myagents",
+    "version": "0.6.3",
+    "desc": "AI assistant and task automation workbench",
+    "homepage": "https://myagents.io/",
+    "date": "2026-12-21T01:01:42Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/myagents.rb",
+    "commit_sha": "ec14e7c92a42e70560dcac9301c926dd6049b1b1"
+  },
+  {
+    "type": "cask",
+    "name": "atomic-chat",
+    "version": "2.7.3",
+    "desc": "Chat client and local inference server for large language models",
+    "homepage": "https://atomic.chat/",
+    "date": "2026-12-21T01:10:44Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/atomic-chat.rb",
+    "commit_sha": "bdd9f12366b57c46f99c5a693fca8881ff5e7eca"
+  },
+  {
+    "type": "cask",
+    "name": "balenaetcher",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/balenaetcher.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "fenn",
+    "version": "1.4.1",
+    "desc": "File manager",
+    "homepage": "https://www.usefenn.com/",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/fenn.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "meta-quest-remote-desktop",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/meta-quest-remote-desktop.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "ntfstool",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/ntfstool.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "studiolinkstandalone",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/studiolinkstandalone.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "tip",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T01:59:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/tip.rb",
+    "commit_sha": "20bde132ce83a789ab5dbc6859fc412b3c048649"
+  },
+  {
+    "type": "cask",
+    "name": "dbcode",
+    "version": "1.41.0",
+    "desc": "Database client for SQL and NoSQL databases",
+    "homepage": "https://dbcode.io/",
+    "date": "2026-12-21T04:35:23Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/dbcode.rb",
+    "commit_sha": "b024ddc4a0a071bb6f742a4c54bd05bf9bfd51cd"
+  },
+  {
+    "type": "cask",
+    "name": "crossdesk",
+    "version": "1.7.13,20261221,4",
+    "desc": "Remote desktop software",
+    "homepage": "https://www.crossdesk.cn/",
+    "date": "2026-12-21T06:11:46Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/crossdesk.rb",
+    "commit_sha": "183c448f1c1c48a655bfcd8152c867ce129d545a"
+  },
+  {
+    "type": "cask",
+    "name": "stencil-tern",
+    "version": "1.0.1,20261220-234644-5803524",
+    "desc": "Terminal emulator",
+    "homepage": "https://stencil.so/tern",
+    "date": "2026-12-21T12:42:50Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/stencil-tern.rb",
+    "commit_sha": "52a532930d3a8aac2728f55b5cd7d0ed8c2e9485"
+  },
+  {
+    "type": "cask",
+    "name": "mcpsafari",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T18:04:56Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/mcpsafari.rb",
+    "commit_sha": "05dfafa07f06d4c73200e302fb765821a93c18f1"
+  },
+  {
+    "type": "cask",
+    "name": "hermes-conduit",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T20:40:43Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/h/hermes-conduit.rb",
+    "commit_sha": "8f61499c055959432e995c52d5f9aea9d67ee444"
   }
 ]
