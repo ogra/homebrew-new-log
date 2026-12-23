@@ -155327,5 +155327,126 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/h/hermes-conduit.rb",
     "commit_sha": "8f61499c055959432e995c52d5f9aea9d67ee444"
+  },
+  {
+    "type": "formula",
+    "name": "tokedex",
+    "version": "0.1.12",
+    "desc": "Administrative CLI for self-hosted Tokedex LLM gateways",
+    "homepage": "https://tokedex.artificialanalysis.ai/",
+    "date": "2026-12-21T22:04:35Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/tokedex.rb",
+    "commit_sha": "b72b80085c4ea01c633031b53b7635582d0833c5"
+  },
+  {
+    "type": "cask",
+    "name": "removemacai",
+    "version": "1.5.0",
+    "desc": "Turns off Apple Intelligence and removes its models",
+    "homepage": "https://github.com/omlahore/RemoveMacAI",
+    "date": "2026-12-21T17:24:52Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/removemacai.rb",
+    "commit_sha": "b3ff2fa45c5235b0b606aca8369772fdaf1e0a08"
+  },
+  {
+    "type": "cask",
+    "name": "magnitude",
+    "version": "0.3.50",
+    "desc": "AI inference engine",
+    "homepage": "https://magnitude.dev/",
+    "date": "2026-12-21T18:04:01Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/magnitude.rb",
+    "commit_sha": "7889dca92372f915aa4ccf66f7648180a434eb08"
+  },
+  {
+    "type": "cask",
+    "name": "studiolinkstandalone",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-21T18:04:01Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/studiolinkstandalone.rb",
+    "commit_sha": "7889dca92372f915aa4ccf66f7648180a434eb08"
+  },
+  {
+    "type": "cask",
+    "name": "betterwispr",
+    "version": "0.1.6",
+    "desc": "Voice dictation and meeting notes",
+    "homepage": "https://betterwispr.com/",
+    "date": "2026-12-21T21:47:32Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/b/betterwispr.rb",
+    "commit_sha": "b508fa5d044fe3e331b12e69da80d6c003e446b8"
+  },
+  {
+    "type": "cask",
+    "name": "doubao-cli",
+    "version": "2.41.1",
+    "desc": "Command-line interface for Doubao AI",
+    "homepage": "https://www.doubao.com/work/docs/zh-cn/doubao-cli",
+    "date": "2026-12-22T01:32:52Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/doubao-cli.rb",
+    "commit_sha": "cec3497fbbf504d50269399f430a76ade3979a8f"
+  },
+  {
+    "type": "cask",
+    "name": "pi-roam",
+    "version": "1.10.0,202612211633",
+    "desc": "Shared workspace for AI agents",
+    "homepage": "https://pi.dev/roam",
+    "date": "2026-12-22T02:56:07Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/pi-roam.rb",
+    "commit_sha": "40787124f631f931e7bc85e714b6342066034859"
+  },
+  {
+    "type": "cask",
+    "name": "gp-connect",
+    "version": "3.8.0",
+    "desc": "Unofficial GlobalProtect VPN client",
+    "homepage": "https://gpgui.com/",
+    "date": "2026-12-22T04:48:41Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/g/gp-connect.rb",
+    "commit_sha": "61963bfb3acc9b4f3f2047f98de5dee65ea89355"
+  },
+  {
+    "type": "cask",
+    "name": "fritax-2025",
+    "version": "25.3.32",
+    "desc": "Tax declaration for the canton of Fribourg for the fiscal year 2025",
+    "homepage": "https://www.fr.ch/impots/personnes-physiques/fritax/telecharger-fritax",
+    "date": "2026-12-22T16:59:51Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/fritax-2025.rb",
+    "commit_sha": "1ae9b4dd339b24bf5d1a9032dfe5adf61056403c"
+  },
+  {
+    "type": "cask",
+    "name": "loopcraft",
+    "version": "0.1.1-nightly.20261221.50743689044.1.gf30317956bab",
+    "desc": "Music production studio and beat maker",
+    "homepage": "https://github.com/storytold/loopcraft",
+    "date": "2026-12-22T17:40:17Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/l/loopcraft.rb",
+    "commit_sha": "c3f782fe6781921498c3b253de37d24face56002"
+  },
+  {
+    "type": "cask",
+    "name": "paperweight",
+    "version": "1.2.1",
+    "desc": "Inbox scanner for finding personal data held by companies",
+    "homepage": "https://www.paperweight.email/",
+    "date": "2026-12-22T21:55:17Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/p/paperweight.rb",
+    "commit_sha": "d1510da410131afd45277628d7de6529e684d9f0"
   }
 ]
