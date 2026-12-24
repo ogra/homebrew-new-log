@@ -155448,5 +155448,203 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/p/paperweight.rb",
     "commit_sha": "d1510da410131afd45277628d7de6529e684d9f0"
+  },
+  {
+    "type": "formula",
+    "name": "zsh-history-enquirer",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-22T11:29:34Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/z/zsh-history-enquirer.rb",
+    "commit_sha": "cee54f38766e7f8a8387391797448cb67e6b60c3"
+  },
+  {
+    "type": "formula",
+    "name": "ansible@9",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ansible@9.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "archgw",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/archgw.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "botan@2",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/b/botan@2.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "cloudflare-wrangler",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/c/cloudflare-wrangler.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "drafter",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/d/drafter.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "gnome-themes-extra",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gnome-themes-extra.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "gx",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gx.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "hisat2",
+    "version": "2.2.3",
+    "desc": "Graph-based alignment to a population of genomes",
+    "homepage": "https://daehwankimlab.github.io/hisat2/",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/h/hisat2.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "hister",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/h/hister.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "libxml++@5",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libxml++@5.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "parrot",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/parrot.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "swfmill",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/swfmill.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "tctl",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T09:25:48Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/t/tctl.rb",
+    "commit_sha": "3a7f176484437eaa6bbcf68d4693820d8f774df6"
+  },
+  {
+    "type": "formula",
+    "name": "anicraft-cli",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-23T17:41:00Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/anicraft-cli.rb",
+    "commit_sha": "822349e4b612196ff23a4b571ca37807c7bbde91"
+  },
+  {
+    "type": "cask",
+    "name": "freebuff",
+    "version": "0.0.212",
+    "desc": "AI coding assistant",
+    "homepage": "https://freebuff.com/",
+    "date": "2026-12-22T15:40:54Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/freebuff.rb",
+    "commit_sha": "39cd5c701149e42e35807033e67989828e437145"
+  },
+  {
+    "type": "cask",
+    "name": "omlx",
+    "version": "0.8.9",
+    "desc": "LLM inference server for Apple silicon",
+    "homepage": "https://omlx.ai/",
+    "date": "2026-12-23T21:08:31Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/omlx.rb",
+    "commit_sha": "97d6aea7e82b8c64b5b73c8309587a564361c902"
+  },
+  {
+    "type": "cask",
+    "name": "skyfall",
+    "version": "0.3.0",
+    "desc": "Computer-use agent that runs on local models",
+    "homepage": "https://skyfallmac.github.io/",
+    "date": "2026-12-23T21:34:20Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/skyfall.rb",
+    "commit_sha": "d0a10baa5f9e87d2b19ae7c438fd5bc23ad407a9"
   }
 ]
