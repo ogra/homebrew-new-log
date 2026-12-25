@@ -155646,5 +155646,27 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/s/skyfall.rb",
     "commit_sha": "d0a10baa5f9e87d2b19ae7c438fd5bc23ad407a9"
+  },
+  {
+    "type": "formula",
+    "name": "vue-cli",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-24T00:10:50Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/v/vue-cli.rb",
+    "commit_sha": "526509173c255a099aa2e93601aed3f50d5b2aa4"
+  },
+  {
+    "type": "cask",
+    "name": "omni",
+    "version": "0.24.1",
+    "desc": "Semantic file search",
+    "homepage": "https://hanxiao.io/omni/",
+    "date": "2026-12-24T03:00:51Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/omni.rb",
+    "commit_sha": "3fcee4ab48798dba82bad0ead138ed9d1bb9857d"
   }
 ]
