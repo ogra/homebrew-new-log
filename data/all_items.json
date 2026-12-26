@@ -155668,5 +155668,126 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/o/omni.rb",
     "commit_sha": "3fcee4ab48798dba82bad0ead138ed9d1bb9857d"
+  },
+  {
+    "type": "cask",
+    "name": "apptivate",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/a/apptivate.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "font-andagii",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/font/font-a/font-andagii.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "font-humor-sans",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/font/font-h/font-humor-sans.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "iceberg",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/i/iceberg.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "id3-editor",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/i/id3-editor.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "nomachine-enterprise-client",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/n/nomachine-enterprise-client.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "quicklook-json",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/q/quicklook-json.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "save-hollywood",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/save-hollywood.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "terminology",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/t/terminology.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "unexpectedly",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/u/unexpectedly.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "cask",
+    "name": "xact",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-25T01:40:45Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/x/xact.rb",
+    "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
   }
 ]
