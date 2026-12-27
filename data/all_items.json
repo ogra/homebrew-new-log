@@ -155789,5 +155789,60 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/x/xact.rb",
     "commit_sha": "82158d91602a04e7313266cc5b5460b6c9e7e45a"
+  },
+  {
+    "type": "formula",
+    "name": "svt-av2",
+    "version": "0.1",
+    "desc": "AV2 encoder",
+    "homepage": "https://github.com/AOMediaCodec/SVT-AV2",
+    "date": "2026-12-26T01:09:40Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/svt-av2.rb",
+    "commit_sha": "16fdb5c02f07c5b12becb404d6dcb93164c44b6f"
+  },
+  {
+    "type": "cask",
+    "name": "githalo",
+    "version": "0.10.20",
+    "desc": "Git client for multi-repository projects",
+    "homepage": "https://github.com/chobitsX/githalo",
+    "date": "2026-12-25T10:49:30Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/g/githalo.rb",
+    "commit_sha": "f26d4b7926ffefebc33240a274b4d1ffd3d3dbcd"
+  },
+  {
+    "type": "cask",
+    "name": "druva-insync",
+    "version": "8.2.1,111006",
+    "desc": "Endpoint backup client",
+    "homepage": "https://www.druva.com/",
+    "date": "2026-12-26T11:57:24Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/d/druva-insync.rb",
+    "commit_sha": "9b30b0d06b5854fd5be1c504401e367a11eed7b4"
+  },
+  {
+    "type": "cask",
+    "name": "empryo",
+    "version": "4.2.2",
+    "desc": "AI coding agent",
+    "homepage": "https://empryo.com/",
+    "date": "2026-12-26T11:57:24Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/empryo.rb",
+    "commit_sha": "9b30b0d06b5854fd5be1c504401e367a11eed7b4"
+  },
+  {
+    "type": "cask",
+    "name": "rooftop",
+    "version": "3581.0.0",
+    "desc": "Voice chat and screen sharing",
+    "homepage": "https://rooftop.gg/",
+    "date": "2026-12-26T11:57:24Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/r/rooftop.rb",
+    "commit_sha": "9b30b0d06b5854fd5be1c504401e367a11eed7b4"
   }
 ]
