@@ -156174,5 +156174,148 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/p/pixivbiu-app.rb",
     "commit_sha": "e5282c578f27d69c8333af540cc8dfad0686a29c"
+  },
+  {
+    "type": "formula",
+    "name": "gel",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T10:59:59Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gel.rb",
+    "commit_sha": "26bfffe2c6ab97d7a615a64cc5b10ce9a1774393"
+  },
+  {
+    "type": "formula",
+    "name": "gnome-themes-extra",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T10:59:59Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gnome-themes-extra.rb",
+    "commit_sha": "26bfffe2c6ab97d7a615a64cc5b10ce9a1774393"
+  },
+  {
+    "type": "formula",
+    "name": "vue-cli",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T10:59:59Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/v/vue-cli.rb",
+    "commit_sha": "26bfffe2c6ab97d7a615a64cc5b10ce9a1774393"
+  },
+  {
+    "type": "formula",
+    "name": "zsh-history-enquirer",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T10:59:59Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/z/zsh-history-enquirer.rb",
+    "commit_sha": "26bfffe2c6ab97d7a615a64cc5b10ce9a1774393"
+  },
+  {
+    "type": "formula",
+    "name": "libuuid",
+    "version": "2.42.4",
+    "desc": "Universally unique id library",
+    "homepage": "https://en.wikipedia.org/wiki/Util-linux",
+    "date": "2026-12-27T18:45:53Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libuuid.rb",
+    "commit_sha": "be126426d3433c5e9fe1f9227d803587c05a3200"
+  },
+  {
+    "type": "formula",
+    "name": "nless",
+    "version": "2.2.1",
+    "desc": "TUI pager for exploring and analyzing tabular data",
+    "homepage": "https://github.com/mpryor/nless",
+    "date": "2026-12-28T16:17:23Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/n/nless.rb",
+    "commit_sha": "0242aefc7823bafc8347eedf59920752a17159f7"
+  },
+  {
+    "type": "cask",
+    "name": "messenger",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T14:25:00Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/messenger.rb",
+    "commit_sha": "cb322543d086af4b50a3832ace8a38d5084facac"
+  },
+  {
+    "type": "cask",
+    "name": "old-school-runescape",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-27T14:25:00Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/o/old-school-runescape.rb",
+    "commit_sha": "cb322543d086af4b50a3832ace8a38d5084facac"
+  },
+  {
+    "type": "cask",
+    "name": "shiyin",
+    "version": "6.6.0",
+    "desc": "Meeting recorder and transcription tool",
+    "homepage": "https://shiyin.weibuilds.com/",
+    "date": "2026-12-27T14:25:00Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/shiyin.rb",
+    "commit_sha": "cb322543d086af4b50a3832ace8a38d5084facac"
+  },
+  {
+    "type": "cask",
+    "name": "holeberry",
+    "version": "1.6.0",
+    "desc": "Menu bar app to monitor and control Pi-hole instances",
+    "homepage": "https://github.com/pedrovieira/Holeberry",
+    "date": "2026-12-28T00:13:52Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/h/holeberry.rb",
+    "commit_sha": "85a1f3d26ad9e4af9b50317b4f88ce252f6db660"
+  },
+  {
+    "type": "cask",
+    "name": "flectar-mail",
+    "version": "0.1.0-beta.2",
+    "desc": "Email client",
+    "homepage": "https://flectar.com/mail/",
+    "date": "2026-12-28T00:35:54Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/f/flectar-mail.rb",
+    "commit_sha": "7d9f3f69ae4cbc05a10d0c5234dec2c85db4fb6e"
+  },
+  {
+    "type": "cask",
+    "name": "egron",
+    "version": "1.9.1",
+    "desc": "Firewall and network monitor",
+    "homepage": "https://getegron.com/",
+    "date": "2026-12-28T01:49:40Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/egron.rb",
+    "commit_sha": "2fcd5cdcaa70dea530c33f153ca8369ac0b21134"
+  },
+  {
+    "type": "cask",
+    "name": "capybar",
+    "version": "0.12.0",
+    "desc": "Menu bar manager",
+    "homepage": "https://github.com/stepn1k/CapyBar",
+    "date": "2026-12-28T10:58:01Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/c/capybar.rb",
+    "commit_sha": "1e38bf650f2cd8abc26a60caca8845ed1e3789d0"
   }
 ]
