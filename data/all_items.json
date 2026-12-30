@@ -156317,5 +156317,104 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/c/capybar.rb",
     "commit_sha": "1e38bf650f2cd8abc26a60caca8845ed1e3789d0"
+  },
+  {
+    "type": "formula",
+    "name": "ruby@4.0",
+    "version": "4.0.10",
+    "desc": "Powerful, clean, object-oriented scripting language",
+    "homepage": "https://www.ruby-lang.org/",
+    "date": "2026-12-28T19:34:12Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/r/ruby@4.0.rb",
+    "commit_sha": "8cfd141e232baa5de21a59e9bda112a279b56565"
+  },
+  {
+    "type": "formula",
+    "name": "vtracer-cli",
+    "version": "1.1.0",
+    "desc": "Convert raster images to vector graphics",
+    "homepage": "https://github.com/visioncortex/vtracer",
+    "date": "2026-12-29T00:42:31Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/v/vtracer-cli.rb",
+    "commit_sha": "5396f20ff51de513f1efc6f52df2d0f9c24cf903"
+  },
+  {
+    "type": "formula",
+    "name": "gel",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-29T04:46:32Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/g/gel.rb",
+    "commit_sha": "58d1b52bb51d599fda93b8ca3665d5ce12eb690e"
+  },
+  {
+    "type": "formula",
+    "name": "stronghold",
+    "version": "2.0",
+    "desc": "Securely configure your Mac from the terminal",
+    "homepage": "https://github.com/alichtman/stronghold",
+    "date": "2026-12-29T04:46:32Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/stronghold.rb",
+    "commit_sha": "58d1b52bb51d599fda93b8ca3665d5ce12eb690e"
+  },
+  {
+    "type": "formula",
+    "name": "ada",
+    "version": "2.3.2",
+    "desc": "Headless coding agent for editors, shells and CI",
+    "homepage": "https://ada.agi.li/",
+    "date": "2026-12-29T06:55:08Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/a/ada.rb",
+    "commit_sha": "09eab6bddebebda67ee25afebf510d68e85bd102"
+  },
+  {
+    "type": "cask",
+    "name": "kurlo",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-29T10:30:46Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/k/kurlo.rb",
+    "commit_sha": "ce37c774bd6e94bcff4709ab48d725485867d389"
+  },
+  {
+    "type": "cask",
+    "name": "spaceeye",
+    "version": "3.0.0",
+    "desc": "Live satellite imagery of Earth as desktop wallpaper",
+    "homepage": "https://spaceeye.app/",
+    "date": "2026-12-29T18:14:32Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/spaceeye.rb",
+    "commit_sha": "87e3cb0243a974ec03af5eead38ed72c7c22bd1a"
+  },
+  {
+    "type": "cask",
+    "name": "elyx",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-29T19:41:47Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/elyx.rb",
+    "commit_sha": "ad030c96c4a0ee5e14181ab0f7120bf33ac656f1"
+  },
+  {
+    "type": "cask",
+    "name": "myxterm",
+    "version": "1.0.1",
+    "desc": "Terminal and remote desktop client",
+    "homepage": "https://myxterm.org/",
+    "date": "2026-12-29T21:01:05Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/m/myxterm.rb",
+    "commit_sha": "f70095faca908c1c9224f56ce77d15362098797f"
   }
 ]
