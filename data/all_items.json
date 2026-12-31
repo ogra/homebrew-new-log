@@ -156416,5 +156416,93 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/m/myxterm.rb",
     "commit_sha": "f70095faca908c1c9224f56ce77d15362098797f"
+  },
+  {
+    "type": "formula",
+    "name": "insect",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-29T01:28:14Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/i/insect.rb",
+    "commit_sha": "e092b2e15be50ef821f8e497154868e095a6243d"
+  },
+  {
+    "type": "formula",
+    "name": "libgit2@1.9",
+    "version": "1.9.8",
+    "desc": "C library of Git core methods that is re-entrant and linkable",
+    "homepage": "https://libgit2.org/",
+    "date": "2026-12-29T01:28:16Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libgit2@1.9.rb",
+    "commit_sha": "57804add3ecbc9df4927e19cfb6cf36b22ae3351"
+  },
+  {
+    "type": "formula",
+    "name": "libblkid",
+    "version": "2.42.4",
+    "desc": "Block device identification library",
+    "homepage": "https://en.wikipedia.org/wiki/Util-linux",
+    "date": "2026-12-29T20:15:52Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/lib/libblkid.rb",
+    "commit_sha": "12b8234d20321aac1def877c2239a47beba4f9a1"
+  },
+  {
+    "type": "formula",
+    "name": "sculta",
+    "version": "0.6.0",
+    "desc": "Headless 3D modelling engine and MCP server for AI agents",
+    "homepage": "https://github.com/wrong-nebula/sculta",
+    "date": "2026-12-30T06:50:44Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/s/sculta.rb",
+    "commit_sha": "9d9b8b683b26eebb0507ce12839cac23179032d2"
+  },
+  {
+    "type": "formula",
+    "name": "purple",
+    "version": "4.6.1",
+    "desc": "Terminal SSH manager and SSH config editor",
+    "homepage": "https://getpurple.sh",
+    "date": "2026-12-30T12:32:59Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/p/purple.rb",
+    "commit_sha": "be043ba3ca658db36a94fac4d73d28a4cbe55dfc"
+  },
+  {
+    "type": "cask",
+    "name": "elevenai",
+    "version": "1.1.7",
+    "desc": "Meeting transcription and dictation tool",
+    "homepage": "https://elevenlabs.io/elevenai",
+    "date": "2026-12-30T00:00:31Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/e/elevenai.rb",
+    "commit_sha": "6bb9082b49f6e16e90134d47604ad77ffcf7056f"
+  },
+  {
+    "type": "cask",
+    "name": "stremio-native",
+    "version": "2.1.5,30-216-1-06067244446b",
+    "desc": "Media centre",
+    "homepage": "https://www.stremio.com/",
+    "date": "2026-12-30T03:52:21Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/s/stremio-native.rb",
+    "commit_sha": "28e8aaebf1246926ba91301b1c78efa849cb98a4"
+  },
+  {
+    "type": "cask",
+    "name": "gigperformer",
+    "version": "5.4.2",
+    "desc": "Audio plugin host for live performance",
+    "homepage": "https://gigperformer.com/",
+    "date": "2026-12-30T12:58:09Z",
+    "source_repo": "homebrew-cask",
+    "path": "Casks/g/gigperformer.rb",
+    "commit_sha": "c7bc39fcdd28d72917b2c398630328dd1454d6e0"
   }
 ]
