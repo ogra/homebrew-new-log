@@ -156504,5 +156504,16 @@
     "source_repo": "homebrew-cask",
     "path": "Casks/g/gigperformer.rb",
     "commit_sha": "c7bc39fcdd28d72917b2c398630328dd1454d6e0"
+  },
+  {
+    "type": "formula",
+    "name": "insect",
+    "version": "",
+    "desc": "",
+    "homepage": "",
+    "date": "2026-12-31T01:21:51Z",
+    "source_repo": "homebrew-core",
+    "path": "Formula/i/insect.rb",
+    "commit_sha": "aaafb97d76164ee03795da6f26828a91f391bd1f"
   }
 ]
